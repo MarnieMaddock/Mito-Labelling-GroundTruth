@@ -1,3 +1,56 @@
+/*
+============================================================
+MITOCHONDRIAL MORPHOLOGY ANNOTATION FOR FIJI
+============================================================
+
+Author: Marnie Maddock
+Version: 1.0.0
+Institution: University of Wollongong
+Contact: mmaddock@uow.edu.au; mlm715@uowmail.edu.au
+
+DESCRIPTION
+-----------
+A semi-automated Fiji/ImageJ macro for manual mitochondrial
+morphology annotation and ground-truth dataset generation.
+
+The macro sequentially displays individual mitochondrial
+objects, collects user-defined morphology classifications,
+and exports annotations alongside geometric measurements.
+
+INPUT
+-----
+A pre-segmented, two-dimensional binary mitochondrial image
+with foreground mitochondria on a black background.
+
+MORPHOLOGY CLASSES
+------------------
+p = Punctate
+s = Swollen
+r = Rod
+n = Network
+
+Objects that cannot be confidently classified may be left
+unlabelled.
+
+OUTPUT
+------
+CSV file containing particle measurements and manually
+assigned mitochondrial morphology labels.
+
+REQUIREMENTS
+------------
+- Fiji/ImageJ
+- Analyze Skeleton (2D/3D) plugin
+
+APPLICATIONS
+------------
+- Ground-truth dataset generation for supervised machine learning
+- Inter-annotator agreement analysis
+
+
+============================================================
+*/
+
 // Check if an image is open
 if (nImages() == 0) {
     waitForUser("No image is open. Please open an image and re-run the macro.");
@@ -11,7 +64,7 @@ if (nImages() == 0) {
 	
 	//Dialog box to save user name
 	Dialog.create("Write Your Name");
-	Dialog.addString("Name", "Marnie");
+	DDialog.addString("Annotator name or ID", "Marnie");
 	Dialog.show();
 
 	user_name = Dialog.getString();
