@@ -1,5 +1,7 @@
 # Mitochondrial Morphology Annotation for Ground Truth Dataset Generation
 
+[![DOI](https://zenodo.org/badge/github/1517936404.svg)](https://doi.org/10.5281/zenodo.25820895)
+
 A semi-automated Fiji/ImageJ macro for manual mitochondrial morphology annotation and ground-truth dataset generation from segmented mitochondrial images.
 
 The macro sequentially displays and magnifies individual mitochondrial objects, prompts the annotator to assign a morphology class, and exports annotations alongside quantitative geometric measurements for downstream analysis.
@@ -70,3 +72,7 @@ This macro was developed to generate ground-truth mitochondrial morphology datas
 ## Feedback
 
 Questions, bug reports and suggestions are welcome through GitHub Issues.
+
+## Citation
+
+Image analysis was performed using a custom Fiji/ImageJ macro (Maddock, 2026), with source code and documentation available on GitHub and the archived software available through Zenodo https://doi.org/10.5281/zenodo.25820895
